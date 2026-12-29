@@ -1,0 +1,16 @@
+# Rust
+/target
+
+# KiCad
+*.kicad_prl
+*-backups/
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+fp-info-cache
+_autosave-*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
